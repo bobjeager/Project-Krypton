@@ -39,6 +39,8 @@ Six actes, un fil conducteur : **ce n'est pas la force de Superman qui sauve le 
 
 **Épilogue :** sur le toit du Daily Planet, au coucher du soleil, Clark ouvre sa chemise et s'envole.
 
+📖 **Le script complet** (actes, fiches personnages, missions, document technique) : [docs/SCRIPT.md](docs/SCRIPT.md)
+
 ## Les personnages
 
 **Héros**
