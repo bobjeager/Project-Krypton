@@ -1,0 +1,34 @@
+# =========================================================
+# Project-Krypton - fichiers que Git doit IGNORER
+# (generes automatiquement, personnels ou recreables)
+# =========================================================
+
+# --- Unreal Engine : dossiers regeneres par le moteur ---
+# Sans "/" au debut, ces regles s'appliquent aussi aux plugins
+# (ex. Plugins/MonPlugin/Binaries/).
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Dossier "bac a sable" personnel de chaque developpeur
+Content/Developers/
+
+# --- Visual Studio / Rider / VS Code ---
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# --- Configuration locale de Claude / MCP (propre a chaque PC) ---
+.mcp.json
+
+# --- Fichiers systeme ---
+.DS_Store
+Thumbs.db
+desktop.ini
